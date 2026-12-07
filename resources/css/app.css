@@ -1,0 +1,104 @@
+:root {
+    --cv-dark: #111827;
+    --cv-primary: #7c3aed;
+    --cv-soft: #f6f5ff;
+}
+
+body {
+    background: #f8fafc;
+    color: #1f2937;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: -.5px;
+}
+
+.navbar-brand span {
+    color: var(--cv-primary);
+}
+
+.hero {
+    background: linear-gradient(135deg, #111827, #312e81);
+    color: white;
+    border-radius: 24px;
+}
+
+.hero input {
+    min-height: 52px;
+}
+
+.hero-art {
+    width: 100%;
+    max-width: 330px;
+    height: auto;
+    filter: drop-shadow(0 20px 32px rgba(0, 0, 0, .45));
+}
+
+@media (max-width: 991.98px) {
+    .hero-art {
+        max-width: 230px;
+    }
+}
+
+.genre-card,
+.song-card {
+    border: 0;
+    border-radius: 18px;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, .06);
+}
+
+.genre-card:hover,
+.song-card:hover {
+    transform: translateY(-2px);
+    transition: .2s;
+}
+
+.cover {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 14px;
+    background: #e5e7eb;
+}
+
+.chord-box {
+    white-space: pre-wrap;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    line-height: 1.8;
+    background: #111827;
+    color: #f9fafb;
+    border-radius: 16px;
+    padding: 24px;
+    /* Teks chord ditampilkan penuh agar auto scroll mengikuti tinggi halaman. */
+    max-height: none;
+    overflow: visible;
+}
+
+.muted {
+    color: #6b7280;
+}
+
+.avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #ede9fe;
+    color: #6d28d9;
+    font-weight: 700;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.nav-pills .nav-link.active {
+    background: var(--cv-primary);
+}
+
+footer {
+    margin-top: 80px;
+}
